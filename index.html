@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hanru Wan — Computer Science undergraduate and student researcher at Tsinghua University.">
+  <meta name="color-scheme" content="light">
+  <title>Hanru Wan | Tsinghua University</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="profile">
+      <h1>Hanru Wan</h1>
+      <p class="identity">Undergraduate Student, Computer Science and Technology<br>
+      <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></p>
+      <nav class="links" aria-label="Personal links">
+        <a href="mailto:wanhr24@mails.tsinghua.edu.cn">Email</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/nobodyalan">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="cv.html">CV</a>
+      </nav>
+    </header>
+
+    <section aria-labelledby="about-title">
+      <h2 id="about-title">About Me</h2>
+      <p>I am an undergraduate student in Computer Science at Tsinghua University. I currently work with
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=-AR1yc4AAAAJ">Prof. Tonghan Wang</a>
+      on large language model post-training, particularly training stability and architectural modifications.
+      More broadly, I am interested in machine learning and reinforcement learning, and in understanding
+      why training methods succeed or fail in practice.</p>
+    </section>
+
+    <section aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <article>
+        <h3>Efficient and Stable LLM Post-Training</h3>
+        <p class="meta">With <a href="https://scholar.google.com/citations?hl=en&amp;user=-AR1yc4AAAAJ">Prof. Tonghan Wang</a> · Tsinghua University</p>
+        <p>My current work explores how architectural choices, such as increased recurrent depth and
+        auxiliary branches, influence the effectiveness of model post-training. I also study training
+        behavior closely: while troubleshooting a fine-tuning experiment, I traced stalled optimization
+        to small parameter updates being rounded away in BF16. These experiences have shaped my interest
+        in practical, careful evaluation of learning systems.</p>
+        <p class="small-note">Manuscript in preparation; targeting ICML 2027 submission in January 2027.</p>
+      </article>
+      <article>
+        <h3>Real-Time Motion Recognition for Virtual Drumming</h3>
+        <p class="meta">Research mentor: <a href="https://hci.top/en/authors/13704">Xutong Wang</a> · Tsinghua University</p>
+        <p>I worked on foot-motion recognition using smartphone IMU data for a portable virtual-drumming system.
+        A central challenge was trading off early detection against false positives: waiting for the peak
+        acceleration increased audible delay, while detecting too early made recognition less reliable.
+        I explored this through positive-window annotation and nearby negative training samples. The project
+        gave me experience with end-to-end experiments and real-time constraints.</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected Projects</h2>
+      <p><strong>Connect-Four AI.</strong> Built a learning-based game-playing agent with a policy–value network
+      and Monte Carlo tree search; experimented with training strategies under limited computing resources.</p>
+      <p><strong>Ray Tracing Framework.</strong> Extended a C++ renderer with lighting and material effects,
+      texture handling, and performance improvements using BVH and OpenMP.</p>
+    </section>
+
+    <footer>
+      <p>For education, coursework, awards, and a full list of experience, please see my <a href="cv.html">CV</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
