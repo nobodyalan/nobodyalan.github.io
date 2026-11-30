@@ -1,0 +1,30 @@
+/* Minimal academic homepage — pure CSS */
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: #252525; font: 15.5px/1.65 Arial, Helvetica, sans-serif; }
+main { max-width: 760px; padding: 0 26px; margin: 56px auto 64px; }
+.profile { margin-bottom: 39px; }
+h1 { font-size: 28px; line-height: 1.25; letter-spacing: -0.35px; font-weight: 600; margin: 0 0 9px; }
+.identity { margin: 0 0 12px; color: #525252; line-height: 1.58; }
+a { color: #175fa4; text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; }
+.links { display: flex; flex-wrap: wrap; gap: 9px; font-size: 14.5px; }
+.links span { color: #777; }
+section { margin-top: 29px; }
+h2 { font-size: 18px; font-weight: 600; margin: 0 0 10px; color: #202020; }
+h3 { font-size: 15.5px; font-weight: 600; line-height: 1.4; margin: 0 0 2px; }
+p { margin: 0 0 12px; }
+article + article { margin-top: 23px; }
+.meta { font-size: 14px; color: #636363; margin: 0 0 7px; }
+.small-note { font-size: 14px; color: #656565; margin-top: 8px; }
+footer { margin-top: 33px; padding-top: 13px; border-top: 1px solid #e5e5e5; color: #666; font-size: 13.5px; }
+.cv-title { font-size: 16px; letter-spacing: .04em; border-bottom: 1px solid #ccc; margin: 28px 0 12px; padding-bottom: 2px; }
+.cv-item { margin: 0 0 15px; }
+.cv-item .heading { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.cv-item p, .cv-item ul { margin: 3px 0; }
+.cv-item ul { padding-left: 22px; }
+.cv-item li { margin-bottom: 3px; }
+.cv-sub { color:#555; font-size:14px; }
+@media (max-width: 600px) { main { margin: 28px auto 42px; padding: 0 20px; } body { font-size: 15px; } h1 { font-size: 26px; } .profile { margin-bottom: 30px; } section { margin-top: 24px; } }
+@media print { main { margin: 0 auto; padding: 0; } a { color: inherit; text-decoration: underline; } footer { border: 0; } }
